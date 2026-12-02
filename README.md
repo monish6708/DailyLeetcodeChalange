@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0018-4sum) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0128-longest-consecutive-sequence) |
