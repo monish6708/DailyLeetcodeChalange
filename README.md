@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0560-subarray-sum-equals-k) |
 | [0875-koko-eating-bananas](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0875-koko-eating-bananas) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0560-subarray-sum-equals-k) |
 ## Sorting
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/monish6708/DailyLeetcodeChalange/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
